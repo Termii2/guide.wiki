@@ -88,7 +88,7 @@ show_json(character.items); //prints the information of every item in the game
 ```
 OR
 ```
-show_json(character.items[0]); //prints the information of the item in the inventory slot 0
+show_json(character.items[0]); //prints the information of the item in slot 0
 ```
 
 lets tackle our first requirement.
