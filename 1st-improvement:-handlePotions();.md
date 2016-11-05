@@ -74,7 +74,8 @@ parent.use('mp') makes us use a mana potion from our inventory. parent.use('hp')
 
 This code translated:
 
-```"Use a mp potion if your mp is below 20% OR below 80% OR below 100%. Use a hp potion if our hp is below 70% OR 100%."```
+```"Use a mp potion if our mp is below 20% OR below 80% OR below 100%. Use a hp potion if our hp is below 70% OR 100%."```
+
 Obviously, we dont need to check our health or mana so many times. We will keep that in mind when writing our own Function!
 
 Ok, we need to improve our potion function. The basic one has too many flaws. But what do we need? 
