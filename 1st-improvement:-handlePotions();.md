@@ -54,7 +54,7 @@ here we define a (local) variable called used. We need this to update the date o
 if(new Date()<parent.next_potion) return;
 ```
 
-parent.next_potion returns a date, a date which tells us when we can use the next potion. I said before we can subtract dates from each other, therefore its pretty obvious that we can also compare them with each other. This lane translated would be: if this moment lies before the time, where we can use another potion, quit doing anything else in this function. 
+parent.next_potion returns a date, a date which tells us when we can use the next potion. I said before we can subtract dates from each other, therefore its pretty obvious that we can also compare them with each other. I translate the line: if this moment lies before the time, where we can use another potion, quit doing anything else in this function. 
 
 You might remember our first line, where we check if less than 600ms have passed since we used the last potion. You might ask, why we doublecheck? To be honest, I am not certain either ;). I guess the creater wanted to show 2 ways to test if we can use a potion or not.
 
@@ -70,13 +70,26 @@ character.[variable] gives us the value of our characters variable. In this case
 
 parent.use('mp') makes us use a mana potion from our inventory. parent.use('hp') does the same, but with health potions.
 
-This code translates: use a mp potion if your mp is below 20% OR below 80% OR below 100%. Use a hp potion if your hp is below 70% OR 100%. Obviously, we dont need to check our health or mana so many times. We will keep that in mind when writing our own Function!
+This code translates: use a mp potion if your mp is below 20% OR below 80% OR below 100%. Use a hp potion if our hp is below 70% OR 100%. Obviously, we dont need to check our health or mana so many times. We will keep that in mind when writing our own Function!
 
 Ok, we need to improve our potion function. The basic one has too many flaws. But what do we need? 
 
 1. We want to use a healpotion if we have less than x% of our maximum health and use a mana potion if we have less than y% of our maximum mana.
 2. We want to use potions ONLY if we CAN use one.
 3. We want to be selfsustainable, that means we want to make sure we always have enough potions. We do this by buying a potion we will be using next.
+
+The buying function we need is pretty easy: 
+```js
+buy(item_name, quantity);
+```
+The problem is getting the itemname. We can do that with this command:
+```js
+show_json(character.items); //prints the information of every item in the game
+```
+OR
+```
+show_json(character.items[0]); //prints the information of the item in the inventory slot 0
+```
 
 lets tackle our first requirement.
 
