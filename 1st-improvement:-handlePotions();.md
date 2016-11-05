@@ -54,7 +54,7 @@ here we define a (local) variable called used. We need this to update the date o
 if(new Date()<parent.next_potion) return;
 ```
 
-parent.next_potion returns a date, a date which tells us when we can use the next potion. I said before we can subtract dates with each other, therefore its pretty obvious that we can also compare them with each other. This lane translated would be: if this moment lies before the time, where we can use another potion, quit doing anything else in this function. 
+parent.next_potion returns a date, a date which tells us when we can use the next potion. I said before we can subtract dates from each other, therefore its pretty obvious that we can also compare them with each other. This lane translated would be: if this moment lies before the time, where we can use another potion, quit doing anything else in this function. 
 
 You might remember our first line, where we check if less than 600ms have passed since we used the last potion. You might ask, why we doublecheck? To be honest, I am not certain either ;). I guess the creater wanted to show 2 ways to test if we can use a potion or not.
 
