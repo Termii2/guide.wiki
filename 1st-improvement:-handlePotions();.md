@@ -8,7 +8,7 @@ We can find the definition of that function [here:](https://github.com/kaansoral
 
 ```js
 var safeties=true;
-//more code
+
 function use_hp_or_mp(){
 	if(safeties && mssince(last_potion)<600) return;
 	var used=false;
