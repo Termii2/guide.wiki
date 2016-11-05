@@ -29,7 +29,7 @@ function mssince(a, b) {
 }
 ```
 
-lets talk about what this function does in detail. Its pretty easy, the only hard part might be the meaning of new Date(). 
+lets talk about what use_hp_or_mp() does in detail. Its pretty easy, the only hard part might be the meaning of new Date(). 
 
 new Date() creates a new (nameless) Object. This Object contains information about the year/month/day/hour/minute/second/millisecond it was created. There are many handy things Date allows us to do.
 1. return how many milliseconds have passed since 1st January 1970.
