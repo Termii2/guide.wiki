@@ -4,4 +4,18 @@ The beginners Code is ok for farming in the beginning. But you most likely reali
 use_hp_or_mp();
 ```
 
-We can find the definition of that function [here.](https://github.com/kaansoral/adventureland/blob/master/runner_functions.js)
+We can find the definition of that function [here:](https://github.com/kaansoral/adventureland/blob/master/runner_functions.js)
+
+```js
+function use_hp_or_mp(){
+	if(safeties && mssince(last_potion)<600) return;
+	var used=false;
+	if(new Date()<parent.next_potion) return;
+	if(character.mp/character.max_mp<0.2) parent.use('mp'),used=true; 
+	else if(character.hp/character.max_hp<0.7) parent.use('hp'),used=true;
+	else if(character.mp/character.max_mp<0.8) parent.use('mp'),used=true;
+	else if(character.hp<character.max_hp) parent.use('hp'),used=true;
+	else if(character.mp<character.max_mp) parent.use('mp'),used=true;
+	if(used) last_potion=new Date();
+}
+```
