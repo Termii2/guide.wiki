@@ -11,7 +11,7 @@ Lets get started!
 
 [this](https://github.com/Termii2/guide/blob/master/beginnersCode.js) code helps you farm in the beginning. This code is a perfect starting point for us. We should try to improve it!
 
-1st improvement: handlePotions();
+[1st improvement: handlePotions();](https://github.com/Termii2/guide/wiki/1st-improvement:-handlePotions();)
 
 2nd improvement: target(monsterInfo);
 
