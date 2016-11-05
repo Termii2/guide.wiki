@@ -87,7 +87,7 @@ The problem is getting the itemname. We can do that with this command:
 show_json(character.items); //prints the information of every item in the game
 ```
 OR
-```
+```js
 show_json(character.items[0]); //prints the information of the item in slot 0
 ```
 
