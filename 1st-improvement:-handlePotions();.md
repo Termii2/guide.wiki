@@ -1,4 +1,4 @@
-The beginners Code is ok for farming in the beginning. But you most likely realized, that the beginners code will use potions like crazy. The reason is this line:
+The [beginners Code](https://github.com/Termii2/guide/blob/master/beginnersCode.js) is ok for farming in the beginning. But you most likely realized, that the beginners code will use potions like crazy. The reason is this line:
 
 ```js
 use_hp_or_mp();
