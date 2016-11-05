@@ -12,9 +12,13 @@ Lets get started!
 this code helps you farm in the beginning. This code is a perfect starting point for us. We should try to improve it!
 
 1st improvement: handlePotions();
+
 2nd improvement: target(monsterInfo);
+
 4rd improvement: attack(target);
+
 5th improvement: setInterval(handler, 300);
+
 6th improvement: putting functions into our collection.
 
 If you were to let the code run for some time, you would realize the code is using far too many potions. we should write ourself a better
