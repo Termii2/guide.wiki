@@ -78,19 +78,6 @@ Ok, we need to improve our potion function. The basic one has too many flaws. Bu
 2. We want to use potions ONLY if we CAN use one.
 3. We want to be selfsustainable, that means we want to make sure we always have enough potions. We do this by buying a potion we will be using next.
 
-The buying function we need is pretty easy: 
-```js
-buy(item_name, quantity);
-```
-The problem is getting the itemname. We can do that with this command:
-```js
-show_json(character.items); //prints the information of every item in the game
-```
-OR
-```js
-show_json(character.items[0]); //prints the information of the item in slot 0
-```
-
 lets tackle our first requirement.
 
 ```js
