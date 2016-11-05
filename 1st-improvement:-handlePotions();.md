@@ -75,43 +75,53 @@ Ok, we need to improve our potion function. The basic one has too many flaws. Bu
 
 1. We want to use a healpotion if we have less than x% of our maximum health and use a mana potion if we have less than y% of our maximum mana.
 2. We want to use potions ONLY if we CAN use one.
-3. We want to be selfsustainable, that means we want to make sure we always have enough potions.
+3. We want to be selfsustainable, that means we want to make sure we always have enough potions. We do this by buying a potion we will be using next.
 
 lets tackle our first requirement.
 
 ```js
-function handle_potions(x, y){
-   if(character.mp/character.max_mp<x) parent.use('mp'); 
-   else if(character.hp/character.max_hp<y) parent.use('hp');
+function handle_potions(percent_hp, percent_mp){
+   if(character.hp/character.max_hp<percent_hp){
+      parent.use('hp');
+   }
+   else if(character.mp/character.max_mp<percent_mp){
+      parent.use('mp');
+   } 
 }
 ```
 
 lets tackle our second requirement.
 
 ```js
-function handle_potions(x, y){
-   if(new Date()<parent.next_potion) return;
-   if(character.mp/character.max_mp<x) parent.use('mp'); 
-   else if(character.hp/character.max_hp<y) parent.use('hp');
+function handle_potions(percent_hp, percent_mp){
+   if(new Date()<parent.next_potion){
+      return;
+   }
+   if(character.hp/character.max_hp<percent_hp){
+      buy('hpot0', 1);
+      parent.use('hp');
+   }
+   else if(character.mp/character.max_mp<percent_mp){
+      buy('mpot0', 1); 
+      parent.use('mp');
+   } 
 }
 ```
 
 lets tackle our last requirement.
 
 ```js
-function handle_potions(x, y){
+function handle_potions(percent_hp, percent_mp){
    if(new Date()<parent.next_potion){
       return;
    }
-   if(character.mp/character.max_mp<x){
-      buy('mpot0', 1); 
-      parent.use('mp');
-   } 
-   else if(character.hp/character.max_hp<y){
+   if(character.hp/character.max_hp<percent_hp){
       buy('hpot0', 1);
-      parent.use('hp');
    }
+   else if(character.mp/character.max_mp<percent_mp){
+      buy('mpot0', 1); 
+   } 
 }
 ```
 
-you may find the whole code [here](https://github.com/Termii2/guide/blob/master/handlePotions) :)
+you may find the whole code [here](https://github.com/Termii2/guide/blob/master/handlePotions.js) :)
