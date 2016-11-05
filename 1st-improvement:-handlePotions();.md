@@ -31,9 +31,13 @@ function mssince(a, b) {
 
 lets talk about what this function does in detail. Its pretty easy, the only hard part might be the meaning of new Date(). 
 
-new Date() creates a new (nameless) Object. This Object contains information about the year/month/day/hour/minute/millisecond it was created. last_potion was created in the last iteration or some before. It contains the Date when we used the last potion: 
+new Date() creates a new (nameless) Object. This Object contains information about the year/month/day/hour/minute/second/millisecond it was created. There are many handy things Date allows us to do.
+1. return how many milliseconds have passed since 1st January 1970.
+2. subtract 2 dates from each other. = subtracting the milliseconds from each Date 
+
+lets talk about the lines in the code
 ```js
+if(safeties && mssince(last_potion)<600) return;
 if(used) last_potion=new Date();
 ```
 
-There are tons of nice thing we can do with the Date() objects. One is subtracting them from each other, which gives us the difference in time in milliseconds. 
