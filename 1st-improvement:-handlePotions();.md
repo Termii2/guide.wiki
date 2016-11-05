@@ -70,3 +70,46 @@ character.[variable] gives us the value of our characters variable. In this case
 parent.use('mp') makes us use a mana potion from our inventory. parent.use('hp') does the same, but with health potions.
 
 This code translates: use a mp potion if your mp is below 20% OR below 80% OR below 100%. Use a hp potion if your hp is below 70% OR 100%. Obviously, we dont need to check our health or mana so many times. We will keep that in mind when writing our own Function!
+
+Ok, we need to improve our potion function. The basic one has too many flaws. But what do we need? 
+
+1. We want to use a healpotion if we have less than x% of our maximum health and use a mana potion if we have less than y% of our maximum mana.
+2. We want to use potions ONLY if we CAN use one.
+3. We want to be selfsustainable, that means we want to make sure we always have enough potions.
+
+lets tackle our first requirement.
+
+```js
+function handle_potions(x, y){
+   if(character.mp/character.max_mp<x) parent.use('mp'); 
+   else if(character.hp/character.max_hp<y) parent.use('hp');
+}
+```
+
+lets tackle our second requirement.
+
+```js
+function handle_potions(x, y){
+   if(new Date()<parent.next_potion) return;
+   if(character.mp/character.max_mp<x) parent.use('mp'); 
+   else if(character.hp/character.max_hp<y) parent.use('hp');
+}
+```
+
+lets tackle our last requirement.
+
+```js
+function handle_potions(x, y){
+   if(new Date()<parent.next_potion){
+      return;
+   }
+   if(character.mp/character.max_mp<x){
+      buy('mpot0', 1); 
+      parent.use('mp');
+   } 
+   else if(character.hp/character.max_hp<y){
+      buy('hpot0', 1)
+      parent.use('hp');
+   }
+}
+```
