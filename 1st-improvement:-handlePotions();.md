@@ -29,4 +29,4 @@ function mssince(a, b) {
 }
 ```
 
-lets talk about what this function does in detail.
+lets talk about what this function does in detail. Its pretty easy, the only hard part might be the meaning of new Date(). Date() is a wideley used concept. In [javascript](http://www.w3schools.com/jsref/jsref_obj_date.asp) and [Java](https://docs.oracle.com/javase/8/docs/api/java/util/Date.html) called Date.
