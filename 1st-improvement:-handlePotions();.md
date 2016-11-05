@@ -35,3 +35,5 @@ new Date() creates a new (nameless) Object. This Object contains information abo
 ```js
 if(used) last_potion=new Date();
 ```
+
+There are tons of nice thing we can do with the Date() objects. One is subtracting them from each other, which gives us the difference in time in milliseconds. 
