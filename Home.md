@@ -7,6 +7,8 @@ Those are the most basic functions you want to create. In this guide, I try to c
 Before we start, I want to show you what is possible in adventure world:
 [Pathfinding](http://i.imgur.com/klOEWpZ.png), [GUIs](https://images-1.discordapp.net/.eJwNxsENwyAMAMBdGABX2OA02yCCSNQEI-yoj6q7t_e6j7vn6Va3mw1dAbZDi8zNq8nMrfom0s6ax6G-yAXZLJf9qt0UAi6IgTgxIVOMmCAQ0fIfMj5DRE4PuPury7v70Zv7_gAIdCLm.qBbKX5ktULcnU3ltQ5EzlfZ2_-Y), Webserver, Keylistener, painting and ALOT more.
 
+Lets get started!
+
 this code helps you farm in the beginning. This code is a perfect starting point for us. We should try to improve it!
 
 1st improvement: handlePotions();
