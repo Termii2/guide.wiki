@@ -43,7 +43,7 @@ if(safeties && mssince(last_potion)<600) return;
 if(used) last_potion=new Date();
 ```
 
-The variable safeties is defined as true. mssince(last_potion) returns the milliseconds that have passed since the last potion we have used. If less than 600ms have passed, in other words, if we cant use a potion yet, we return. Return means we exit the function and stop anything we were doing right now.
+The variable safeties is defined as true. mssince(last_potion) returns the milliseconds that have passed since we last used a potion. If less than 600ms have passed, in other words, if we cant use a potion yet, we return. Return means we exit the function and stop anything we were doing right now.
 
 ```js
 var used=false;
