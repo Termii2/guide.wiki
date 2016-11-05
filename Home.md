@@ -13,7 +13,7 @@ Lets get started!
 
 [1st improvement: handlePotions();](https://github.com/Termii2/guide/wiki/1st-improvement:-handlePotions();)
 
-2nd improvement: target(monsterInfo);
+[2nd improvement: target(monsterInfo);](https://github.com/Termii2/guide/wiki/2nd-improvement:-target(monsterInfo);)
 
 4rd improvement: attack(target);
 
