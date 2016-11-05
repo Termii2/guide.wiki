@@ -113,3 +113,5 @@ function handle_potions(x, y){
    }
 }
 ```
+
+you may find the whole code [here](https://github.com/Termii2/guide/blob/master/handlePotions) :)
