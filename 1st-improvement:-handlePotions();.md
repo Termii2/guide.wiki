@@ -20,6 +20,14 @@ function use_hp_or_mp(){
 	else if(character.mp<character.max_mp) parent.use('mp'),used=true;
 	if(used) last_potion=new Date();
 }
+
+
+function mssince(a, b) {
+    if (!b) {
+        b = new Date()
+    }
+    return b.getTime() - a.getTime()
+}
 ```
 
 lets talk about what this function does in detail.
