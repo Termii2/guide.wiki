@@ -7,6 +7,8 @@ use_hp_or_mp();
 We can find the definition of that function [here:](https://github.com/kaansoral/adventureland/blob/master/runner_functions.js)
 
 ```js
+var safeties=true;
+<more code>
 function use_hp_or_mp(){
 	if(safeties && mssince(last_potion)<600) return;
 	var used=false;
@@ -19,3 +21,5 @@ function use_hp_or_mp(){
 	if(used) last_potion=new Date();
 }
 ```
+
+lets talk about what this function does in detail.
