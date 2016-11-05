@@ -81,10 +81,10 @@ lets tackle our first requirement.
 
 ```js
 function handle_potions(percent_hp, percent_mp){
-   if(character.hp/character.max_hp<percent_hp){
+   if(character.hp / character.max_hp < percent_hp){
       parent.use('hp');
    }
-   else if(character.mp/character.max_mp<percent_mp){
+   else if(character.mp / character.max_mp < percent_mp){
       parent.use('mp');
    } 
 }
@@ -94,15 +94,13 @@ lets tackle our second requirement.
 
 ```js
 function handle_potions(percent_hp, percent_mp){
-   if(new Date()<parent.next_potion){
+   if(new Date() < parent.next_potion){
       return;
    }
-   if(character.hp/character.max_hp<percent_hp){
-      buy('hpot0', 1);
+   if(character.hp / character.max_hp < percent_hp){
       parent.use('hp');
    }
-   else if(character.mp/character.max_mp<percent_mp){
-      buy('mpot0', 1); 
+   else if(character.mp / character.max_mp < percent_mp){
       parent.use('mp');
    } 
 }
@@ -112,14 +110,16 @@ lets tackle our last requirement.
 
 ```js
 function handle_potions(percent_hp, percent_mp){
-   if(new Date()<parent.next_potion){
+   if(new Date() < parent.next_potion){
       return;
    }
-   if(character.hp/character.max_hp<percent_hp){
+   if(character.hp / character.max_hp < percent_hp){
       buy('hpot0', 1);
+      parent.use('hp');
    }
-   else if(character.mp/character.max_mp<percent_mp){
+   else if(character.mp / character.max_mp < percent_mp){
       buy('mpot0', 1); 
+      parent.use('mp');
    } 
 }
 ```
