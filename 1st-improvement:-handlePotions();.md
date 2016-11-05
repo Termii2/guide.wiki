@@ -42,7 +42,30 @@ if(safeties && mssince(last_potion)<600) return;
 if(used) last_potion=new Date();
 ```
 
-The variable safities is defined as true. mssince(last_potion) returns the milliseconds that have passed since the last potion we used. If less than 600ms have passed, in other words, if we cant use a potion yet, we return. Return means we exit the function and stop anything we were doing right now.
+The variable safeties is defined as true. mssince(last_potion) returns the milliseconds that have passed since the last potion we have used. If less than 600ms have passed, in other words, if we cant use a potion yet, we return. Return means we exit the function and stop anything we were doing right now.
 
+```js
+var used=false;
+```
+here we define a (local) variable called used. We need this to update the date of the last used potion. 
 
+```js
+if(new Date()<parent.next_potion) return;
+```
+
+parent.next_potion returns a date, a date which tells us when we can use the next potion. I said before we can subtract dates with each other, therefore its pretty obvious that we can also compare them with each other. This lane translated would be: if this moment lies before the time, where we can use another potion, quit doing anything else in this function. 
+
+You might remember our first line, where we check if less than 600ms have passed since we used the last potion. You might ask, why we doublecheck? To be honest, I am not certain either ;). I guess the creater wanted to show 2 ways to test if we can use a potion or not.
+
+```js
+	if(character.mp/character.max_mp<0.2) parent.use('mp'),used=true; 
+	else if(character.hp/character.max_hp<0.7) parent.use('hp'),used=true;
+	else if(character.mp/character.max_mp<0.8) parent.use('mp'),used=true;
+	else if(character.hp<character.max_hp) parent.use('hp'),used=true;
+	else if(character.mp<character.max_mp) parent.use('mp'),used=true;
+```
+
+character.[variable] gives us the value of our characters variable. In this case mp = current mana, hp = current health, max_mp = maximum mana, max_hp = maximum Health. 
+
+parent.use('mp') makes us use a mana potion from our inventory. parent.use('hp') does the same, but with health potions.
 
