@@ -108,7 +108,7 @@ function handle_potions(x, y){
       parent.use('mp');
    } 
    else if(character.hp/character.max_hp<y){
-      buy('hpot0', 1)
+      buy('hpot0', 1);
       parent.use('hp');
    }
 }
