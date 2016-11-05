@@ -65,7 +65,8 @@ You might remember our first line, where we check if less than 600ms have passed
 	else if(character.mp<character.max_mp) parent.use('mp'),used=true;
 ```
 
-character.[variable] gives us the value of our characters variable. In this case mp = current mana, hp = current health, max_mp = maximum mana, max_hp = maximum Health. 
+character.[variable] gives us the value of our characters variable. In this case mp=current mana, hp=current health, max_mp=maximum mana, max_hp=maximum health. 
 
 parent.use('mp') makes us use a mana potion from our inventory. parent.use('hp') does the same, but with health potions.
 
+This code translates: use a mp potion if your mp is below 20% OR below 80% OR below 100%. Use a hp potion if your hp is below 70% OR 100%. Obviously, we dont need to check our health or mana so many times. We will keep that in mind when writing our own Function!
