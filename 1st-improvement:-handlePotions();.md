@@ -21,7 +21,6 @@ function use_hp_or_mp(){
 	if(used) last_potion=new Date();
 }
 
-
 function mssince(a, b) {
     if (!b) {
         b = new Date()
